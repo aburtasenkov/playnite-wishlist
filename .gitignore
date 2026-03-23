@@ -1,0 +1,36 @@
+## visual studio
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+## build outputs
+*.pext
+*.dll
+*.pdb
+*.exe
+
+## .NET NuGet
+project.lock.json
+project.fragment.lock.json
+artifacts/
+publish/
+*.nupkg
+# NuGet packages folder
+packages/
+
+## OS specific
+.DS_Store
+Thumbs.db
+
+## playnite specific
+/Test/
+# Playnite logs if you're running it from within the dev environment
+*.log
+
+## backend
+secrets.json
+appsettings.Development.json

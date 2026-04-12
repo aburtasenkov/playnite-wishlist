@@ -1,0 +1,10 @@
+﻿Id: SidebarWishlist_ca5ebad7-100f-4e16-844f-2dc422e4469a
+Name: Sidebar Wishlist
+Author: Anton Burtasenkov
+Version: 0.1.0
+Module: SidebarWishlist.dll
+Type: GenericPlugin
+Icon: icon.png
+Links:
+  - Name: GitHub
+    Url: https://github.com/aburtasenkov/playnite-wishlist
